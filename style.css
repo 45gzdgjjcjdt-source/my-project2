@@ -1,0 +1,159 @@
+.wrapper {
+    margin: 0 auto;
+    width: 1440px;
+    background-color: #1C1C1C;
+    color: white;
+}
+.container {
+    width: 1143px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+header ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.banner {
+    width: 1440px;
+    height: 750px;
+    position: relative;
+}
+.banner img {
+    width: 1440px;
+    height: 750px;
+}
+.text{
+   position: absolute;
+   top: 150px;
+   left: 150px;
+}
+button{
+    width: 165px;
+    height: 49px;
+    background-color: #F6762C;
+    color: white;
+    border-radius: 5px;
+}
+.text h1{
+    font-size: 57px;
+    font-weight: 500;
+}
+.text p {
+   font-size: 18px;
+   font-weight: 400;
+}
+
+
+
+
+.cards{
+   display: flex; 
+   justify-content: space-between;
+   align-items: center;
+   gap: 20px;
+   margin-top: 60px;
+}
+.card{
+    width: 262px;
+    height: 323px;
+    background-color: #312f30;
+    border-radius: 10px;
+
+
+    text-align: center;
+}
+.card img{
+width: 262px;
+height: 175px;
+}
+.card h4{
+    font-size: 20px;
+    font-weight: 500;
+}
+.card p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.king{
+ height: 543px;
+ background-color: #312F30;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 60px;
+ margin-top: 70px;
+}
+.king img{
+width: 500px;
+height: 480px;
+}
+.king-text h2{
+  font-size: 44px;
+  font-weight: 500;
+}
+.king-text span{
+    color: #F6762C;
+    font-size: 20px;
+    font-weight: 300;
+}
+.king-text p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ccc;
+}
+
+.Sanjar{
+width: 262px;
+height: 323px;
+top: 1001px;
+left: 1110px;
+border-radius: 10px;
+}
+.Sanjar img{
+width: 262px;
+height: 175px;
+top: 1001px;
+left: 1110px;
+
+}
+.Sanjar h4{
+width: 92px;
+height: 23px;
+top: 1204px;
+left: 1194px;
+}
+.Sanjar p{
+    width: 240px;
+    height: 49px;
+    top: 1240px;
+    left: 1121px;
+    opacity: 70%;
+}
+
+
+.down{
+    height: 170px;
+    background-color: #312F30;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+footer{
+    height: 381px;
+    background-color: #1C1C1C;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+footer ul{
+    list-style: none;
+
+}
